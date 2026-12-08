@@ -31,15 +31,15 @@
 		<dc:title id="title">The Third Round</dc:title>
 		<meta property="file-as" refines="#title">Third Round, The</meta>
 		<dc:subject id="subject-1">Detective and mystery stories</dc:subject>
-		<dc:subject id="subject-2">English fiction--20th century</dc:subject>
-		<dc:subject id="subject-3">World War, 1914-1918--Veterans--Fiction</dc:subject>
-		<dc:subject id="subject-4">Drummond, Bulldog (Fictitious character)--Fiction</dc:subject>
 		<meta property="authority" refines="#subject-1">LCSH</meta>
 		<meta property="term" refines="#subject-1">sh85037260</meta>
+		<dc:subject id="subject-2">English fiction--20th century</dc:subject>
 		<meta property="authority" refines="#subject-2">LCSH</meta>
 		<meta property="term" refines="#subject-2">sh85043367</meta>
+		<dc:subject id="subject-3">World War, 1914-1918--Veterans--Fiction</dc:subject>
 		<meta property="authority" refines="#subject-3">LCSH</meta>
 		<meta property="term" refines="#subject-3">sh2008113481</meta>
+		<dc:subject id="subject-4">Drummond, Bulldog (Fictitious character)--Fiction</dc:subject>
 		<meta property="authority" refines="#subject-4">LCSH</meta>
 		<meta property="term" refines="#subject-4">sh00008332</meta>
 		<meta property="schema:genre">Adventure</meta>
